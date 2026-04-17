@@ -4,7 +4,7 @@ A source-cited medical question-answering system running on a corpus of PubMed a
 
 ---
 
-## Folder Structure
+## 📁 Folder Structure
 
 ```
 .
@@ -62,7 +62,7 @@ A source-cited medical question-answering system running on a corpus of PubMed a
 
 ---
 
-## Setup & Usage
+## ⚙️ Setup & Usage
 
 ### Requirements
 
@@ -115,7 +115,7 @@ python main.py all         # Run all parts sequentially
 
 ---
 
-## Approach
+## 🧠 Approach
 
 ### Part 1 — Data Pipeline
 
@@ -220,7 +220,7 @@ BM25 and cosine similarity operate on completely different scales: BM25 score is
 
 ---
 
-## Evaluation
+## 📊 Evaluation
 
 ### Metrics and Selection Rationale
 
@@ -346,7 +346,7 @@ In production, a framework such as [RAGAS](https://docs.ragas.io) would be used 
 
 ---
 
-## Bonus Note
+## ✨ Bonus Note
 
 Additionally, `Cross-Encoder Reranking` and `Judge Validation` are integrated into this project; Part 3 results belong to this integrated version.
 
@@ -356,7 +356,7 @@ Additionally, `Cross-Encoder Reranking` and `Judge Validation` are integrated in
 
 ---
 
-## Review — Approach, Trade-offs, and Future Improvements
+## 🔍 Review — Approach, Trade-offs, and Future Improvements
 
 ### Model Choice and Trade-off
 
@@ -401,7 +401,7 @@ Additionally, `Cross-Encoder Reranking` and `Judge Validation` are integrated in
 
 ---
 
-## Scenario Question (README Answer)
+## 🧭 Scenario Question
 
 **Question:**  
 The team wants to benchmark a 70B open-source LLM for medical QA.  
@@ -443,7 +443,7 @@ This way, deadline is protected and benchmark conditions are transparently docum
 
 ---
 
-## AI Usage Statement
+## 🤖 AI Usage Statement
 
 In this project, AI tools were used for the following purposes:
 
@@ -458,7 +458,7 @@ My development approach:
 
 ---
 
-## References
+## 📚 References
 
 | Source | Why It Was Used | Status |
 |---|---|---|
