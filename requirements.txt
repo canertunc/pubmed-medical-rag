@@ -1,0 +1,9 @@
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Phase 2 — Retrieval
+rank-bm25==0.2.2
+sentence-transformers>=3.0.0
+
+# Phase 3 — RAG Generation
+google-genai>=1.0.0
